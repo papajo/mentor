@@ -44,6 +44,7 @@
   .prices a{background:var(--accent);color:#fff}
   .prices span.btn{background:#f6ece2;color:var(--accent)}
   .small{font-size:13px;color:var(--muted);margin:10px 0 0}
+  .bookbtn{display:inline-block;margin-top:10px;padding:10px 16px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}
   footer{text-align:center;font-size:12px;color:#a39488;margin-top:28px}
   @media(max-width:520px){.row,.who,.prices{grid-template-columns:1fr}h1{font-size:26px}}
 </style>
@@ -58,7 +59,7 @@
     <h2>How it works</h2>
     <ol>
       <li><b>Fill in the form below.</b> Takes about 3 minutes.</li>
-      <li><b>Free 20-minute first call.</b> We look at where you are and where you want to go.</li>
+      <li><b>Book a free 20-minute call</b> at a time that suits you, right after the form. We look at where you are and where you want to go.</li>
       <li><b>You get a 30-day plan:</b> the skills to learn, 1–2 real projects to build, and how to show them on GitHub and LinkedIn.</li>
       <li><b>Keep going if it helps.</b> Weekly check-ins, code and resume reviews, mock interviews.</li>
     </ol>
@@ -78,10 +79,10 @@
     <h2>Prices</h2>
     <div class="prices">
       <div><span class="amt">Free</span><span class="nm">First call</span><span class="ds">20 minutes. Your 30-day plan.</span><span class="btn">Start with the form</span></div>
-      <div><span class="amt">$25</span><span class="nm">One session</span><span class="ds">45 minutes. Code, resume or interview help.</span><a href="https://buy.stripe.com/eVq7sL3Yf9kkbpz94k1RC00" target="_blank" rel="noopener">Pay $25</a></div>
+      <div><span class="amt">$25</span><span class="nm">One session</span><span class="ds">45 minutes. Code, resume or interview help.</span><a href="https://cal.com/papajo/45min" target="_blank" rel="noopener">Book &amp; pay $25</a></div>
       <div><span class="amt">$79</span><span class="nm">4-week pack</span><span class="ds">4 weekly 30-min calls, plus code and resume reviews by email.</span><a href="https://buy.stripe.com/8x29ATeCT544dxHeoE1RC01" target="_blank" rel="noopener">Pay $79</a></div>
     </div>
-    <p class="small">Prices in US dollars. Pay after your free call, once we've agreed a time. Card payments by Stripe. If your card doesn't work, tell me and we'll find another way.</p>
+    <p class="small">Prices in US dollars. Book a paid session after your free call. Card payments by Stripe. If your card doesn't work, tell me and we'll find another way.</p>
   </div>
 
   <div class="card">
@@ -146,7 +147,7 @@
       <label for="links">GitHub or LinkedIn link <span class="hint">(optional)</span></label>
       <input id="links" name="links" type="url" placeholder="https://">
 
-      <button type="submit" id="btn">Send — I'll reply within 2 days</button>
+      <button type="submit" id="btn">Send and book my free call</button>
       <div id="msg" class="msg" role="status"></div>
     </form>
   </div>
@@ -170,9 +171,9 @@ f.addEventListener('submit',async e=>{
   try{
     const r=await fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'}});
     if(!r.ok)throw 0;
-    f.reset();msg.textContent='Thanks! Got it. I\'ll reply by email within 2 days to set up your free first call.';msg.className='msg ok';
+    f.reset();msg.innerHTML='<b>Thanks! Got it.</b> Now pick a time for your free 20-minute call:<a class="bookbtn" href="https://cal.com/papajo/20min" target="_blank" rel="noopener">Book my free call</a>';msg.className='msg ok';
   }catch(_){msg.textContent='Something went wrong. Please try again in a minute.';msg.className='msg err'}
-  btn.disabled=false;btn.textContent='Send — I\'ll reply within 2 days';
+  btn.disabled=false;btn.textContent='Send and book my free call';
 });
 </script>
 </body>
