@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tech Career Mentoring with PV Joshi</title>
+<meta name="description" content="1-on-1 mentoring for students and early-career developers: learn, build real AI projects, and stand out in the job market. 30+ years in IT.">
+<style>
+  *{box-sizing:border-box}
+  :root{--ink:#2a211d;--muted:#6f625a;--bg:#fbf6f0;--card:#fff;--line:#e8ddd2;--accent:#b54c3d;--accent2:#c47c3b}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  .wrap{max-width:680px;margin:0 auto;padding:28px 18px 40px}
+  .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+  h1{font-size:30px;line-height:1.2;margin:8px 0 10px}
+  .lead{font-size:17px;color:var(--muted);margin:0 0 20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+  .card h2{font-size:18px;margin:0 0 10px}
+  ol,ul{margin:0;padding-left:20px}
+  li{margin:6px 0}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .who div{background:#f6ece2;border-radius:10px;padding:10px 12px;font-size:14px}
+  .who b{display:block;color:var(--accent)}
+  label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+  .hint{font-weight:400;color:var(--muted)}
+  input[type=text],input[type=email],input[type=url],select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:16px;background:#fff;color:var(--ink);font-family:inherit}
+  textarea{min-height:90px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent2);border-color:transparent}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips label{margin:0;font-weight:500;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:#fff;cursor:pointer}
+  .chips input{margin-right:6px;accent-color:var(--accent)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.6}
+  .msg{margin-top:14px;padding:12px;border-radius:10px;display:none}
+  .ok{background:#eef6ea;color:#2f5b22;display:block}
+  .err{background:#fbe9e6;color:#8a2d20;display:block}
+  .hp{position:absolute;left:-5000px}
+  footer{text-align:center;font-size:12px;color:#a39488;margin-top:28px}
+  @media(max-width:520px){.row,.who{grid-template-columns:1fr}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">1-on-1 mentoring · online · worldwide</span>
+  <h1>Stand out in the AI job market. Build proof, not just certificates.</h1>
+  <p class="lead">I spent 30+ years building and fixing business software, from C and Unix to mainframes to the web. Today I build with Python, JavaScript and the latest AI models every day. I'll help you pick the right skills, build real projects, and show them to employers.</p>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Fill in the form below.</b> Takes about 3 minutes.</li>
+      <li><b>Free 20-minute first call.</b> We look at where you are and where you want to go.</li>
+      <li><b>You get a 30-day plan:</b> the skills to learn, 1–2 real projects to build, and how to show them on GitHub and LinkedIn.</li>
+      <li><b>Keep going if it helps.</b> Weekly check-ins, code and resume reviews, mock interviews.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Who it's for</h2>
+    <div class="who">
+      <div><b>Students</b>Not sure what to learn or how to get noticed</div>
+      <div><b>New grads</b>Applying a lot, hearing nothing back</div>
+      <div><b>Career switchers</b>Moving into software or AI from another field</div>
+      <div><b>Working developers</b>Want to add AI skills without starting over</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Tell me about you</h2>
+    <form id="f" action="https://formspree.io/f/xdegvzqk" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New mentoring request">
+      <input type="hidden" name="source" value="mentor-intake">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+      <div class="row">
+        <div><label for="name">Your name</label><input id="name" name="name" type="text" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+      </div>
+
+      <div class="row">
+        <div><label for="country">Country / city</label><input id="country" name="country" type="text" placeholder="e.g. Lagos, Nigeria"></div>
+        <div><label for="stage">Where are you now?</label>
+          <select id="stage" name="stage" required>
+            <option value="">Pick one</option>
+            <option>Student</option><option>New graduate</option><option>Career switcher</option><option>Working developer</option><option>Other</option>
+          </select></div>
+      </div>
+
+      <label for="field">What are you studying or working in? <span class="hint">(e.g. Computer Science, 2nd year)</span></label>
+      <input id="field" name="field" type="text">
+
+      <label>What's your main goal? <span class="hint">(pick any)</span></label>
+      <div class="chips">
+        <label><input type="checkbox" name="goal" value="First job or internship">First job or internship</label>
+        <label><input type="checkbox" name="goal" value="Learn AI skills">Learn AI skills</label>
+        <label><input type="checkbox" name="goal" value="Build a portfolio">Build a portfolio</label>
+        <label><input type="checkbox" name="goal" value="Freelance income">Freelance income</label>
+        <label><input type="checkbox" name="goal" value="Interview prep">Interview prep</label>
+        <label><input type="checkbox" name="goal" value="Switch careers">Switch careers</label>
+      </div>
+
+      <label>What do you know already? <span class="hint">(pick any)</span></label>
+      <div class="chips">
+        <label><input type="checkbox" name="skills" value="Python">Python</label>
+        <label><input type="checkbox" name="skills" value="JavaScript">JavaScript</label>
+        <label><input type="checkbox" name="skills" value="HTML/CSS">HTML/CSS</label>
+        <label><input type="checkbox" name="skills" value="SQL">SQL</label>
+        <label><input type="checkbox" name="skills" value="Git/GitHub">Git/GitHub</label>
+        <label><input type="checkbox" name="skills" value="Using AI tools (ChatGPT, Claude...)">Using AI tools</label>
+        <label><input type="checkbox" name="skills" value="Just starting">Just starting</label>
+      </div>
+
+      <label for="blocker">What's the biggest thing holding you back right now?</label>
+      <textarea id="blocker" name="blocker" required></textarea>
+
+      <div class="row">
+        <div><label for="hours">Hours per week you can give</label>
+          <select id="hours" name="hours">
+            <option value="">Pick one</option><option>Under 5</option><option>5–10</option><option>10–20</option><option>20+</option>
+          </select></div>
+        <div><label for="format">Best way to meet</label>
+          <select id="format" name="format">
+            <option value="">Pick one</option><option>Video call</option><option>WhatsApp chat</option><option>Email</option>
+          </select></div>
+      </div>
+
+      <label for="links">GitHub or LinkedIn link <span class="hint">(optional)</span></label>
+      <input id="links" name="links" type="url" placeholder="https://">
+
+      <button type="submit" id="btn">Send — I'll reply within 2 days</button>
+      <div id="msg" class="msg" role="status"></div>
+    </form>
+  </div>
+
+  <footer>© 2026 PV Joshi</footer>
+</div>
+<script>
+const f=document.getElementById('f'),btn=document.getElementById('btn'),msg=document.getElementById('msg');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  msg.className='msg';
+  const need=['name','email','stage','blocker'].filter(id=>!document.getElementById(id).value.trim());
+  const em=document.getElementById('email').value.trim();
+  if(need.length||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){
+    msg.textContent='Please fill in your name, a valid email, where you are now, and what is holding you back.';
+    msg.className='msg err';return;
+  }
+  btn.disabled=true;btn.textContent='Sending...';
+  const d=new FormData(f);
+  ['goal','skills'].forEach(k=>{const v=d.getAll(k);d.delete(k);d.append(k,v.join(', '))});
+  try{
+    const r=await fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'}});
+    if(!r.ok)throw 0;
+    f.reset();msg.textContent='Thanks! Got it. I\'ll reply by email within 2 days to set up your free first call.';msg.className='msg ok';
+  }catch(_){msg.textContent='Something went wrong. Please try again in a minute.';msg.className='msg err'}
+  btn.disabled=false;btn.textContent='Send — I\'ll reply within 2 days';
+});
+</script>
+</body>
+</html>
